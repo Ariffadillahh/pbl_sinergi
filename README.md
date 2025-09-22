@@ -7,8 +7,8 @@ Panduan lengkap untuk menjalankan project Laravel yang menggunakan database **Or
 ## 📂 1. Clone Repository
 Clone project dari GitHub:
 ```bash
-git clone https://github.com/username/nama-project.git
-cd nama-project
+git clone https://github.com/Ariffadillahh/pbl_sinergi.git
+cd pbl_sinergi
 ```
 
 ## 📦 Install Dependencies
